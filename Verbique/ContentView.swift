@@ -8,14 +8,15 @@
 import SwiftUI
 
 struct ContentView: View {
+    let data: JSONVerbData = Bundle.main.decode("verbs.json")
+    
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
+        List(data.verbs) { verb in
+            VStack(alignment: .leading) {
+                Text(verb.infinitive)
+                Text(verb.translation)
+            }
         }
-        .padding()
     }
 }
 

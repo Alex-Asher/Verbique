@@ -1,0 +1,1897 @@
+{
+  "schemaVersion": 1,
+  "language": "fr",
+  "verbs": [
+    {
+      "id": "parler",
+      "infinitive": "parler",
+      "translation": "to speak",
+      "group": "1st",
+      "conjugationType": "regular",
+      "auxiliary": "avoir",
+      "conjugations": [
+        {
+          "mood": "indicatif",
+          "tense": "present",
+          "forms": [
+            {
+              "pronounKey": "je",
+              "pronoun": "je",
+              "form": "parle",
+              "displayForm": "je parle"
+            },
+            {
+              "pronounKey": "tu",
+              "pronoun": "tu",
+              "form": "parles",
+              "displayForm": "tu parles"
+            },
+            {
+              "pronounKey": "ilElle",
+              "pronoun": "il / elle",
+              "form": "parle",
+              "displayForm": "il / elle parle"
+            },
+            {
+              "pronounKey": "nous",
+              "pronoun": "nous",
+              "form": "parlons",
+              "displayForm": "nous parlons"
+            },
+            {
+              "pronounKey": "vous",
+              "pronoun": "vous",
+              "form": "parlez",
+              "displayForm": "vous parlez"
+            },
+            {
+              "pronounKey": "ilsElles",
+              "pronoun": "ils / elles",
+              "form": "parlent",
+              "displayForm": "ils / elles parlent"
+            }
+          ]
+        },
+        {
+          "mood": "indicatif",
+          "tense": "passeCompose",
+          "forms": [
+            {
+              "pronounKey": "je",
+              "pronoun": "je",
+              "form": "ai parlé",
+              "displayForm": "j'ai parlé"
+            },
+            {
+              "pronounKey": "tu",
+              "pronoun": "tu",
+              "form": "as parlé",
+              "displayForm": "tu as parlé"
+            },
+            {
+              "pronounKey": "ilElle",
+              "pronoun": "il / elle",
+              "form": "a parlé",
+              "displayForm": "il a parlé"
+            },
+            {
+              "pronounKey": "nous",
+              "pronoun": "nous",
+              "form": "avons parlé",
+              "displayForm": "nous avons parlé"
+            },
+            {
+              "pronounKey": "vous",
+              "pronoun": "vous",
+              "form": "avez parlé",
+              "displayForm": "vous avez parlé"
+            },
+            {
+              "pronounKey": "ilsElles",
+              "pronoun": "ils / elles",
+              "form": "ont parlé",
+              "displayForm": "ils ont parlé"
+            }
+          ],
+          "auxiliary": "avoir"
+        },
+        {
+          "mood": "indicatif",
+          "tense": "imparfait",
+          "forms": [
+            {
+              "pronounKey": "je",
+              "pronoun": "je",
+              "form": "parlais",
+              "displayForm": "je parlais"
+            },
+            {
+              "pronounKey": "tu",
+              "pronoun": "tu",
+              "form": "parlais",
+              "displayForm": "tu parlais"
+            },
+            {
+              "pronounKey": "ilElle",
+              "pronoun": "il / elle",
+              "form": "parlait",
+              "displayForm": "il / elle parlait"
+            },
+            {
+              "pronounKey": "nous",
+              "pronoun": "nous",
+              "form": "parlions",
+              "displayForm": "nous parlions"
+            },
+            {
+              "pronounKey": "vous",
+              "pronoun": "vous",
+              "form": "parliez",
+              "displayForm": "vous parliez"
+            },
+            {
+              "pronounKey": "ilsElles",
+              "pronoun": "ils / elles",
+              "form": "parlaient",
+              "displayForm": "ils / elles parlaient"
+            }
+          ]
+        },
+        {
+          "mood": "subjonctif",
+          "tense": "present",
+          "forms": [
+            {
+              "pronounKey": "je",
+              "pronoun": "je",
+              "form": "parle",
+              "displayForm": "que je parle"
+            },
+            {
+              "pronounKey": "tu",
+              "pronoun": "tu",
+              "form": "parles",
+              "displayForm": "que tu parles"
+            },
+            {
+              "pronounKey": "ilElle",
+              "pronoun": "il / elle",
+              "form": "parle",
+              "displayForm": "qu'il parle",
+              "acceptedDisplayForms": [
+                "qu'elle parle"
+              ]
+            },
+            {
+              "pronounKey": "nous",
+              "pronoun": "nous",
+              "form": "parlions",
+              "displayForm": "que nous parlions"
+            },
+            {
+              "pronounKey": "vous",
+              "pronoun": "vous",
+              "form": "parliez",
+              "displayForm": "que vous parliez"
+            },
+            {
+              "pronounKey": "ilsElles",
+              "pronoun": "ils / elles",
+              "form": "parlent",
+              "displayForm": "qu'ils parlent",
+              "acceptedDisplayForms": [
+                "qu'elles parlent"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finir",
+      "infinitive": "finir",
+      "translation": "to finish",
+      "group": "2nd",
+      "conjugationType": "regular",
+      "auxiliary": "avoir",
+      "conjugations": [
+        {
+          "mood": "indicatif",
+          "tense": "present",
+          "forms": [
+            {
+              "pronounKey": "je",
+              "pronoun": "je",
+              "form": "finis",
+              "displayForm": "je finis"
+            },
+            {
+              "pronounKey": "tu",
+              "pronoun": "tu",
+              "form": "finis",
+              "displayForm": "tu finis"
+            },
+            {
+              "pronounKey": "ilElle",
+              "pronoun": "il / elle",
+              "form": "finit",
+              "displayForm": "il / elle finit"
+            },
+            {
+              "pronounKey": "nous",
+              "pronoun": "nous",
+              "form": "finissons",
+              "displayForm": "nous finissons"
+            },
+            {
+              "pronounKey": "vous",
+              "pronoun": "vous",
+              "form": "finissez",
+              "displayForm": "vous finissez"
+            },
+            {
+              "pronounKey": "ilsElles",
+              "pronoun": "ils / elles",
+              "form": "finissent",
+              "displayForm": "ils / elles finissent"
+            }
+          ]
+        },
+        {
+          "mood": "indicatif",
+          "tense": "passeCompose",
+          "forms": [
+            {
+              "pronounKey": "je",
+              "pronoun": "je",
+              "form": "ai fini",
+              "displayForm": "j'ai fini"
+            },
+            {
+              "pronounKey": "tu",
+              "pronoun": "tu",
+              "form": "as fini",
+              "displayForm": "tu as fini"
+            },
+            {
+              "pronounKey": "ilElle",
+              "pronoun": "il / elle",
+              "form": "a fini",
+              "displayForm": "il a fini"
+            },
+            {
+              "pronounKey": "nous",
+              "pronoun": "nous",
+              "form": "avons fini",
+              "displayForm": "nous avons fini"
+            },
+            {
+              "pronounKey": "vous",
+              "pronoun": "vous",
+              "form": "avez fini",
+              "displayForm": "vous avez fini"
+            },
+            {
+              "pronounKey": "ilsElles",
+              "pronoun": "ils / elles",
+              "form": "ont fini",
+              "displayForm": "ils ont fini"
+            }
+          ],
+          "auxiliary": "avoir"
+        },
+        {
+          "mood": "indicatif",
+          "tense": "imparfait",
+          "forms": [
+            {
+              "pronounKey": "je",
+              "pronoun": "je",
+              "form": "finissais",
+              "displayForm": "je finissais"
+            },
+            {
+              "pronounKey": "tu",
+              "pronoun": "tu",
+              "form": "finissais",
+              "displayForm": "tu finissais"
+            },
+            {
+              "pronounKey": "ilElle",
+              "pronoun": "il / elle",
+              "form": "finissait",
+              "displayForm": "il / elle finissait"
+            },
+            {
+              "pronounKey": "nous",
+              "pronoun": "nous",
+              "form": "finissions",
+              "displayForm": "nous finissions"
+            },
+            {
+              "pronounKey": "vous",
+              "pronoun": "vous",
+              "form": "finissiez",
+              "displayForm": "vous finissiez"
+            },
+            {
+              "pronounKey": "ilsElles",
+              "pronoun": "ils / elles",
+              "form": "finissaient",
+              "displayForm": "ils / elles finissaient"
+            }
+          ]
+        },
+        {
+          "mood": "subjonctif",
+          "tense": "present",
+          "forms": [
+            {
+              "pronounKey": "je",
+              "pronoun": "je",
+              "form": "finisse",
+              "displayForm": "que je finisse"
+            },
+            {
+              "pronounKey": "tu",
+              "pronoun": "tu",
+              "form": "finisses",
+              "displayForm": "que tu finisses"
+            },
+            {
+              "pronounKey": "ilElle",
+              "pronoun": "il / elle",
+              "form": "finisse",
+              "displayForm": "qu'il finisse",
+              "acceptedDisplayForms": [
+                "qu'elle finisse"
+              ]
+            },
+            {
+              "pronounKey": "nous",
+              "pronoun": "nous",
+              "form": "finissions",
+              "displayForm": "que nous finissions"
+            },
+            {
+              "pronounKey": "vous",
+              "pronoun": "vous",
+              "form": "finissiez",
+              "displayForm": "que vous finissiez"
+            },
+            {
+              "pronounKey": "ilsElles",
+              "pronoun": "ils / elles",
+              "form": "finissent",
+              "displayForm": "qu'ils finissent",
+              "acceptedDisplayForms": [
+                "qu'elles finissent"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vendre",
+      "infinitive": "vendre",
+      "translation": "to sell",
+      "group": "3rd",
+      "conjugationType": "regular",
+      "auxiliary": "avoir",
+      "conjugations": [
+        {
+          "mood": "indicatif",
+          "tense": "present",
+          "forms": [
+            {
+              "pronounKey": "je",
+              "pronoun": "je",
+              "form": "vends",
+              "displayForm": "je vends"
+            },
+            {
+              "pronounKey": "tu",
+              "pronoun": "tu",
+              "form": "vends",
+              "displayForm": "tu vends"
+            },
+            {
+              "pronounKey": "ilElle",
+              "pronoun": "il / elle",
+              "form": "vend",
+              "displayForm": "il / elle vend"
+            },
+            {
+              "pronounKey": "nous",
+              "pronoun": "nous",
+              "form": "vendons",
+              "displayForm": "nous vendons"
+            },
+            {
+              "pronounKey": "vous",
+              "pronoun": "vous",
+              "form": "vendez",
+              "displayForm": "vous vendez"
+            },
+            {
+              "pronounKey": "ilsElles",
+              "pronoun": "ils / elles",
+              "form": "vendent",
+              "displayForm": "ils / elles vendent"
+            }
+          ]
+        },
+        {
+          "mood": "indicatif",
+          "tense": "passeCompose",
+          "forms": [
+            {
+              "pronounKey": "je",
+              "pronoun": "je",
+              "form": "ai vendu",
+              "displayForm": "j'ai vendu"
+            },
+            {
+              "pronounKey": "tu",
+              "pronoun": "tu",
+              "form": "as vendu",
+              "displayForm": "tu as vendu"
+            },
+            {
+              "pronounKey": "ilElle",
+              "pronoun": "il / elle",
+              "form": "a vendu",
+              "displayForm": "il a vendu"
+            },
+            {
+              "pronounKey": "nous",
+              "pronoun": "nous",
+              "form": "avons vendu",
+              "displayForm": "nous avons vendu"
+            },
+            {
+              "pronounKey": "vous",
+              "pronoun": "vous",
+              "form": "avez vendu",
+              "displayForm": "vous avez vendu"
+            },
+            {
+              "pronounKey": "ilsElles",
+              "pronoun": "ils / elles",
+              "form": "ont vendu",
+              "displayForm": "ils ont vendu"
+            }
+          ],
+          "auxiliary": "avoir"
+        },
+        {
+          "mood": "indicatif",
+          "tense": "imparfait",
+          "forms": [
+            {
+              "pronounKey": "je",
+              "pronoun": "je",
+              "form": "vendais",
+              "displayForm": "je vendais"
+            },
+            {
+              "pronounKey": "tu",
+              "pronoun": "tu",
+              "form": "vendais",
+              "displayForm": "tu vendais"
+            },
+            {
+              "pronounKey": "ilElle",
+              "pronoun": "il / elle",
+              "form": "vendait",
+              "displayForm": "il / elle vendait"
+            },
+            {
+              "pronounKey": "nous",
+              "pronoun": "nous",
+              "form": "vendions",
+              "displayForm": "nous vendions"
+            },
+            {
+              "pronounKey": "vous",
+              "pronoun": "vous",
+              "form": "vendiez",
+              "displayForm": "vous vendiez"
+            },
+            {
+              "pronounKey": "ilsElles",
+              "pronoun": "ils / elles",
+              "form": "vendaient",
+              "displayForm": "ils / elles vendaient"
+            }
+          ]
+        },
+        {
+          "mood": "subjonctif",
+          "tense": "present",
+          "forms": [
+            {
+              "pronounKey": "je",
+              "pronoun": "je",
+              "form": "vende",
+              "displayForm": "que je vende"
+            },
+            {
+              "pronounKey": "tu",
+              "pronoun": "tu",
+              "form": "vendes",
+              "displayForm": "que tu vendes"
+            },
+            {
+              "pronounKey": "ilElle",
+              "pronoun": "il / elle",
+              "form": "vende",
+              "displayForm": "qu'il vende",
+              "acceptedDisplayForms": [
+                "qu'elle vende"
+              ]
+            },
+            {
+              "pronounKey": "nous",
+              "pronoun": "nous",
+              "form": "vendions",
+              "displayForm": "que nous vendions"
+            },
+            {
+              "pronounKey": "vous",
+              "pronoun": "vous",
+              "form": "vendiez",
+              "displayForm": "que vous vendiez"
+            },
+            {
+              "pronounKey": "ilsElles",
+              "pronoun": "ils / elles",
+              "form": "vendent",
+              "displayForm": "qu'ils vendent",
+              "acceptedDisplayForms": [
+                "qu'elles vendent"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "être",
+      "infinitive": "être",
+      "translation": "to be",
+      "group": "3rd",
+      "conjugationType": "irregular",
+      "auxiliary": "avoir",
+      "conjugations": [
+        {
+          "mood": "indicatif",
+          "tense": "present",
+          "forms": [
+            {
+              "pronounKey": "je",
+              "pronoun": "je",
+              "form": "suis",
+              "displayForm": "je suis"
+            },
+            {
+              "pronounKey": "tu",
+              "pronoun": "tu",
+              "form": "es",
+              "displayForm": "tu es"
+            },
+            {
+              "pronounKey": "ilElle",
+              "pronoun": "il / elle",
+              "form": "est",
+              "displayForm": "il / elle est"
+            },
+            {
+              "pronounKey": "nous",
+              "pronoun": "nous",
+              "form": "sommes",
+              "displayForm": "nous sommes"
+            },
+            {
+              "pronounKey": "vous",
+              "pronoun": "vous",
+              "form": "êtes",
+              "displayForm": "vous êtes"
+            },
+            {
+              "pronounKey": "ilsElles",
+              "pronoun": "ils / elles",
+              "form": "sont",
+              "displayForm": "ils / elles sont"
+            }
+          ]
+        },
+        {
+          "mood": "indicatif",
+          "tense": "passeCompose",
+          "forms": [
+            {
+              "pronounKey": "je",
+              "pronoun": "je",
+              "form": "ai été",
+              "displayForm": "j'ai été"
+            },
+            {
+              "pronounKey": "tu",
+              "pronoun": "tu",
+              "form": "as été",
+              "displayForm": "tu as été"
+            },
+            {
+              "pronounKey": "ilElle",
+              "pronoun": "il / elle",
+              "form": "a été",
+              "displayForm": "il a été"
+            },
+            {
+              "pronounKey": "nous",
+              "pronoun": "nous",
+              "form": "avons été",
+              "displayForm": "nous avons été"
+            },
+            {
+              "pronounKey": "vous",
+              "pronoun": "vous",
+              "form": "avez été",
+              "displayForm": "vous avez été"
+            },
+            {
+              "pronounKey": "ilsElles",
+              "pronoun": "ils / elles",
+              "form": "ont été",
+              "displayForm": "ils ont été"
+            }
+          ],
+          "auxiliary": "avoir"
+        },
+        {
+          "mood": "indicatif",
+          "tense": "imparfait",
+          "forms": [
+            {
+              "pronounKey": "je",
+              "pronoun": "je",
+              "form": "étais",
+              "displayForm": "j'étais"
+            },
+            {
+              "pronounKey": "tu",
+              "pronoun": "tu",
+              "form": "étais",
+              "displayForm": "tu étais"
+            },
+            {
+              "pronounKey": "ilElle",
+              "pronoun": "il / elle",
+              "form": "était",
+              "displayForm": "il / elle était"
+            },
+            {
+              "pronounKey": "nous",
+              "pronoun": "nous",
+              "form": "étions",
+              "displayForm": "nous étions"
+            },
+            {
+              "pronounKey": "vous",
+              "pronoun": "vous",
+              "form": "étiez",
+              "displayForm": "vous étiez"
+            },
+            {
+              "pronounKey": "ilsElles",
+              "pronoun": "ils / elles",
+              "form": "étaient",
+              "displayForm": "ils / elles étaient"
+            }
+          ]
+        },
+        {
+          "mood": "subjonctif",
+          "tense": "present",
+          "forms": [
+            {
+              "pronounKey": "je",
+              "pronoun": "je",
+              "form": "sois",
+              "displayForm": "que je sois"
+            },
+            {
+              "pronounKey": "tu",
+              "pronoun": "tu",
+              "form": "sois",
+              "displayForm": "que tu sois"
+            },
+            {
+              "pronounKey": "ilElle",
+              "pronoun": "il / elle",
+              "form": "soit",
+              "displayForm": "qu'il soit",
+              "acceptedDisplayForms": [
+                "qu'elle soit"
+              ]
+            },
+            {
+              "pronounKey": "nous",
+              "pronoun": "nous",
+              "form": "soyons",
+              "displayForm": "que nous soyons"
+            },
+            {
+              "pronounKey": "vous",
+              "pronoun": "vous",
+              "form": "soyez",
+              "displayForm": "que vous soyez"
+            },
+            {
+              "pronounKey": "ilsElles",
+              "pronoun": "ils / elles",
+              "form": "soient",
+              "displayForm": "qu'ils soient",
+              "acceptedDisplayForms": [
+                "qu'elles soient"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "avoir",
+      "infinitive": "avoir",
+      "translation": "to have",
+      "group": "3rd",
+      "conjugationType": "irregular",
+      "auxiliary": "avoir",
+      "conjugations": [
+        {
+          "mood": "indicatif",
+          "tense": "present",
+          "forms": [
+            {
+              "pronounKey": "je",
+              "pronoun": "je",
+              "form": "ai",
+              "displayForm": "je ai"
+            },
+            {
+              "pronounKey": "tu",
+              "pronoun": "tu",
+              "form": "as",
+              "displayForm": "tu as"
+            },
+            {
+              "pronounKey": "ilElle",
+              "pronoun": "il / elle",
+              "form": "a",
+              "displayForm": "il / elle a"
+            },
+            {
+              "pronounKey": "nous",
+              "pronoun": "nous",
+              "form": "avons",
+              "displayForm": "nous avons"
+            },
+            {
+              "pronounKey": "vous",
+              "pronoun": "vous",
+              "form": "avez",
+              "displayForm": "vous avez"
+            },
+            {
+              "pronounKey": "ilsElles",
+              "pronoun": "ils / elles",
+              "form": "ont",
+              "displayForm": "ils / elles ont"
+            }
+          ]
+        },
+        {
+          "mood": "indicatif",
+          "tense": "passeCompose",
+          "forms": [
+            {
+              "pronounKey": "je",
+              "pronoun": "je",
+              "form": "ai eu",
+              "displayForm": "j'ai eu"
+            },
+            {
+              "pronounKey": "tu",
+              "pronoun": "tu",
+              "form": "as eu",
+              "displayForm": "tu as eu"
+            },
+            {
+              "pronounKey": "ilElle",
+              "pronoun": "il / elle",
+              "form": "a eu",
+              "displayForm": "il a eu"
+            },
+            {
+              "pronounKey": "nous",
+              "pronoun": "nous",
+              "form": "avons eu",
+              "displayForm": "nous avons eu"
+            },
+            {
+              "pronounKey": "vous",
+              "pronoun": "vous",
+              "form": "avez eu",
+              "displayForm": "vous avez eu"
+            },
+            {
+              "pronounKey": "ilsElles",
+              "pronoun": "ils / elles",
+              "form": "ont eu",
+              "displayForm": "ils ont eu"
+            }
+          ],
+          "auxiliary": "avoir"
+        },
+        {
+          "mood": "indicatif",
+          "tense": "imparfait",
+          "forms": [
+            {
+              "pronounKey": "je",
+              "pronoun": "je",
+              "form": "avais",
+              "displayForm": "je avais"
+            },
+            {
+              "pronounKey": "tu",
+              "pronoun": "tu",
+              "form": "avais",
+              "displayForm": "tu avais"
+            },
+            {
+              "pronounKey": "ilElle",
+              "pronoun": "il / elle",
+              "form": "avait",
+              "displayForm": "il / elle avait"
+            },
+            {
+              "pronounKey": "nous",
+              "pronoun": "nous",
+              "form": "avions",
+              "displayForm": "nous avions"
+            },
+            {
+              "pronounKey": "vous",
+              "pronoun": "vous",
+              "form": "aviez",
+              "displayForm": "vous aviez"
+            },
+            {
+              "pronounKey": "ilsElles",
+              "pronoun": "ils / elles",
+              "form": "avaient",
+              "displayForm": "ils / elles avaient"
+            }
+          ]
+        },
+        {
+          "mood": "subjonctif",
+          "tense": "present",
+          "forms": [
+            {
+              "pronounKey": "je",
+              "pronoun": "je",
+              "form": "aie",
+              "displayForm": "que j'aie"
+            },
+            {
+              "pronounKey": "tu",
+              "pronoun": "tu",
+              "form": "aies",
+              "displayForm": "que tu aies"
+            },
+            {
+              "pronounKey": "ilElle",
+              "pronoun": "il / elle",
+              "form": "ait",
+              "displayForm": "qu'il ait",
+              "acceptedDisplayForms": [
+                "qu'elle ait"
+              ]
+            },
+            {
+              "pronounKey": "nous",
+              "pronoun": "nous",
+              "form": "ayons",
+              "displayForm": "que nous ayons"
+            },
+            {
+              "pronounKey": "vous",
+              "pronoun": "vous",
+              "form": "ayez",
+              "displayForm": "que vous ayez"
+            },
+            {
+              "pronounKey": "ilsElles",
+              "pronoun": "ils / elles",
+              "form": "aient",
+              "displayForm": "qu'ils aient",
+              "acceptedDisplayForms": [
+                "qu'elles aient"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aller",
+      "infinitive": "aller",
+      "translation": "to go",
+      "group": "3rd",
+      "conjugationType": "irregular",
+      "auxiliary": "être",
+      "conjugations": [
+        {
+          "mood": "indicatif",
+          "tense": "present",
+          "forms": [
+            {
+              "pronounKey": "je",
+              "pronoun": "je",
+              "form": "vais",
+              "displayForm": "je vais"
+            },
+            {
+              "pronounKey": "tu",
+              "pronoun": "tu",
+              "form": "vas",
+              "displayForm": "tu vas"
+            },
+            {
+              "pronounKey": "ilElle",
+              "pronoun": "il / elle",
+              "form": "va",
+              "displayForm": "il / elle va"
+            },
+            {
+              "pronounKey": "nous",
+              "pronoun": "nous",
+              "form": "allons",
+              "displayForm": "nous allons"
+            },
+            {
+              "pronounKey": "vous",
+              "pronoun": "vous",
+              "form": "allez",
+              "displayForm": "vous allez"
+            },
+            {
+              "pronounKey": "ilsElles",
+              "pronoun": "ils / elles",
+              "form": "vont",
+              "displayForm": "ils / elles vont"
+            }
+          ]
+        },
+        {
+          "mood": "indicatif",
+          "tense": "passeCompose",
+          "forms": [
+            {
+              "pronounKey": "je",
+              "pronoun": "je",
+              "form": "suis allé",
+              "acceptedForms": [
+                "suis allée"
+              ],
+              "acceptedDisplayForms": [
+                "je suis allée"
+              ],
+              "displayForm": "je suis allé"
+            },
+            {
+              "pronounKey": "tu",
+              "pronoun": "tu",
+              "form": "es allé",
+              "acceptedForms": [
+                "es allée"
+              ],
+              "acceptedDisplayForms": [
+                "tu es allée"
+              ],
+              "displayForm": "tu es allé"
+            },
+            {
+              "pronounKey": "ilElle",
+              "pronoun": "il / elle",
+              "form": "est allé",
+              "acceptedForms": [
+                "elle est allée"
+              ],
+              "acceptedDisplayForms": [
+                "elle est allée"
+              ],
+              "displayForm": "il est allé"
+            },
+            {
+              "pronounKey": "nous",
+              "pronoun": "nous",
+              "form": "sommes allés",
+              "acceptedForms": [
+                "sommes allées"
+              ],
+              "acceptedDisplayForms": [
+                "nous sommes allées"
+              ],
+              "displayForm": "nous sommes allés"
+            },
+            {
+              "pronounKey": "vous",
+              "pronoun": "vous",
+              "form": "êtes allé",
+              "acceptedForms": [
+                "êtes allée",
+                "êtes allés",
+                "êtes allées"
+              ],
+              "acceptedDisplayForms": [
+                "vous êtes allée",
+                "vous êtes allés",
+                "vous êtes allées"
+              ],
+              "displayForm": "vous êtes allé"
+            },
+            {
+              "pronounKey": "ilsElles",
+              "pronoun": "ils / elles",
+              "form": "sont allés",
+              "acceptedForms": [
+                "elles sont allées"
+              ],
+              "acceptedDisplayForms": [
+                "elles sont allées"
+              ],
+              "displayForm": "ils sont allés"
+            }
+          ],
+          "auxiliary": "être",
+          "note": "Participe passé agrees with the subject when être is used."
+        },
+        {
+          "mood": "indicatif",
+          "tense": "imparfait",
+          "forms": [
+            {
+              "pronounKey": "je",
+              "pronoun": "je",
+              "form": "allais",
+              "displayForm": "je allais"
+            },
+            {
+              "pronounKey": "tu",
+              "pronoun": "tu",
+              "form": "allais",
+              "displayForm": "tu allais"
+            },
+            {
+              "pronounKey": "ilElle",
+              "pronoun": "il / elle",
+              "form": "allait",
+              "displayForm": "il / elle allait"
+            },
+            {
+              "pronounKey": "nous",
+              "pronoun": "nous",
+              "form": "allions",
+              "displayForm": "nous allions"
+            },
+            {
+              "pronounKey": "vous",
+              "pronoun": "vous",
+              "form": "alliez",
+              "displayForm": "vous alliez"
+            },
+            {
+              "pronounKey": "ilsElles",
+              "pronoun": "ils / elles",
+              "form": "allaient",
+              "displayForm": "ils / elles allaient"
+            }
+          ]
+        },
+        {
+          "mood": "subjonctif",
+          "tense": "present",
+          "forms": [
+            {
+              "pronounKey": "je",
+              "pronoun": "je",
+              "form": "aille",
+              "displayForm": "que je aille"
+            },
+            {
+              "pronounKey": "tu",
+              "pronoun": "tu",
+              "form": "ailles",
+              "displayForm": "que tu ailles"
+            },
+            {
+              "pronounKey": "ilElle",
+              "pronoun": "il / elle",
+              "form": "aille",
+              "displayForm": "qu'il aille",
+              "acceptedDisplayForms": [
+                "qu'elle aille"
+              ]
+            },
+            {
+              "pronounKey": "nous",
+              "pronoun": "nous",
+              "form": "allions",
+              "displayForm": "que nous allions"
+            },
+            {
+              "pronounKey": "vous",
+              "pronoun": "vous",
+              "form": "alliez",
+              "displayForm": "que vous alliez"
+            },
+            {
+              "pronounKey": "ilsElles",
+              "pronoun": "ils / elles",
+              "form": "aillent",
+              "displayForm": "qu'ils aillent",
+              "acceptedDisplayForms": [
+                "qu'elles aillent"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "faire",
+      "infinitive": "faire",
+      "translation": "to do / to make",
+      "group": "3rd",
+      "conjugationType": "irregular",
+      "auxiliary": "avoir",
+      "conjugations": [
+        {
+          "mood": "indicatif",
+          "tense": "present",
+          "forms": [
+            {
+              "pronounKey": "je",
+              "pronoun": "je",
+              "form": "fais",
+              "displayForm": "je fais"
+            },
+            {
+              "pronounKey": "tu",
+              "pronoun": "tu",
+              "form": "fais",
+              "displayForm": "tu fais"
+            },
+            {
+              "pronounKey": "ilElle",
+              "pronoun": "il / elle",
+              "form": "fait",
+              "displayForm": "il / elle fait"
+            },
+            {
+              "pronounKey": "nous",
+              "pronoun": "nous",
+              "form": "faisons",
+              "displayForm": "nous faisons"
+            },
+            {
+              "pronounKey": "vous",
+              "pronoun": "vous",
+              "form": "faites",
+              "displayForm": "vous faites"
+            },
+            {
+              "pronounKey": "ilsElles",
+              "pronoun": "ils / elles",
+              "form": "font",
+              "displayForm": "ils / elles font"
+            }
+          ]
+        },
+        {
+          "mood": "indicatif",
+          "tense": "passeCompose",
+          "forms": [
+            {
+              "pronounKey": "je",
+              "pronoun": "je",
+              "form": "ai fait",
+              "displayForm": "j'ai fait"
+            },
+            {
+              "pronounKey": "tu",
+              "pronoun": "tu",
+              "form": "as fait",
+              "displayForm": "tu as fait"
+            },
+            {
+              "pronounKey": "ilElle",
+              "pronoun": "il / elle",
+              "form": "a fait",
+              "displayForm": "il a fait"
+            },
+            {
+              "pronounKey": "nous",
+              "pronoun": "nous",
+              "form": "avons fait",
+              "displayForm": "nous avons fait"
+            },
+            {
+              "pronounKey": "vous",
+              "pronoun": "vous",
+              "form": "avez fait",
+              "displayForm": "vous avez fait"
+            },
+            {
+              "pronounKey": "ilsElles",
+              "pronoun": "ils / elles",
+              "form": "ont fait",
+              "displayForm": "ils ont fait"
+            }
+          ],
+          "auxiliary": "avoir"
+        },
+        {
+          "mood": "indicatif",
+          "tense": "imparfait",
+          "forms": [
+            {
+              "pronounKey": "je",
+              "pronoun": "je",
+              "form": "faisais",
+              "displayForm": "je faisais"
+            },
+            {
+              "pronounKey": "tu",
+              "pronoun": "tu",
+              "form": "faisais",
+              "displayForm": "tu faisais"
+            },
+            {
+              "pronounKey": "ilElle",
+              "pronoun": "il / elle",
+              "form": "faisait",
+              "displayForm": "il / elle faisait"
+            },
+            {
+              "pronounKey": "nous",
+              "pronoun": "nous",
+              "form": "faisions",
+              "displayForm": "nous faisions"
+            },
+            {
+              "pronounKey": "vous",
+              "pronoun": "vous",
+              "form": "faisiez",
+              "displayForm": "vous faisiez"
+            },
+            {
+              "pronounKey": "ilsElles",
+              "pronoun": "ils / elles",
+              "form": "faisaient",
+              "displayForm": "ils / elles faisaient"
+            }
+          ]
+        },
+        {
+          "mood": "subjonctif",
+          "tense": "present",
+          "forms": [
+            {
+              "pronounKey": "je",
+              "pronoun": "je",
+              "form": "fasse",
+              "displayForm": "que je fasse"
+            },
+            {
+              "pronounKey": "tu",
+              "pronoun": "tu",
+              "form": "fasses",
+              "displayForm": "que tu fasses"
+            },
+            {
+              "pronounKey": "ilElle",
+              "pronoun": "il / elle",
+              "form": "fasse",
+              "displayForm": "qu'il fasse",
+              "acceptedDisplayForms": [
+                "qu'elle fasse"
+              ]
+            },
+            {
+              "pronounKey": "nous",
+              "pronoun": "nous",
+              "form": "fassions",
+              "displayForm": "que nous fassions"
+            },
+            {
+              "pronounKey": "vous",
+              "pronoun": "vous",
+              "form": "fassiez",
+              "displayForm": "que vous fassiez"
+            },
+            {
+              "pronounKey": "ilsElles",
+              "pronoun": "ils / elles",
+              "form": "fassent",
+              "displayForm": "qu'ils fassent",
+              "acceptedDisplayForms": [
+                "qu'elles fassent"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "prendre",
+      "infinitive": "prendre",
+      "translation": "to take",
+      "group": "3rd",
+      "conjugationType": "irregular",
+      "auxiliary": "avoir",
+      "conjugations": [
+        {
+          "mood": "indicatif",
+          "tense": "present",
+          "forms": [
+            {
+              "pronounKey": "je",
+              "pronoun": "je",
+              "form": "prends",
+              "displayForm": "je prends"
+            },
+            {
+              "pronounKey": "tu",
+              "pronoun": "tu",
+              "form": "prends",
+              "displayForm": "tu prends"
+            },
+            {
+              "pronounKey": "ilElle",
+              "pronoun": "il / elle",
+              "form": "prend",
+              "displayForm": "il / elle prend"
+            },
+            {
+              "pronounKey": "nous",
+              "pronoun": "nous",
+              "form": "prenons",
+              "displayForm": "nous prenons"
+            },
+            {
+              "pronounKey": "vous",
+              "pronoun": "vous",
+              "form": "prenez",
+              "displayForm": "vous prenez"
+            },
+            {
+              "pronounKey": "ilsElles",
+              "pronoun": "ils / elles",
+              "form": "prennent",
+              "displayForm": "ils / elles prennent"
+            }
+          ]
+        },
+        {
+          "mood": "indicatif",
+          "tense": "passeCompose",
+          "forms": [
+            {
+              "pronounKey": "je",
+              "pronoun": "je",
+              "form": "ai pris",
+              "displayForm": "j'ai pris"
+            },
+            {
+              "pronounKey": "tu",
+              "pronoun": "tu",
+              "form": "as pris",
+              "displayForm": "tu as pris"
+            },
+            {
+              "pronounKey": "ilElle",
+              "pronoun": "il / elle",
+              "form": "a pris",
+              "displayForm": "il a pris"
+            },
+            {
+              "pronounKey": "nous",
+              "pronoun": "nous",
+              "form": "avons pris",
+              "displayForm": "nous avons pris"
+            },
+            {
+              "pronounKey": "vous",
+              "pronoun": "vous",
+              "form": "avez pris",
+              "displayForm": "vous avez pris"
+            },
+            {
+              "pronounKey": "ilsElles",
+              "pronoun": "ils / elles",
+              "form": "ont pris",
+              "displayForm": "ils ont pris"
+            }
+          ],
+          "auxiliary": "avoir"
+        },
+        {
+          "mood": "indicatif",
+          "tense": "imparfait",
+          "forms": [
+            {
+              "pronounKey": "je",
+              "pronoun": "je",
+              "form": "prenais",
+              "displayForm": "je prenais"
+            },
+            {
+              "pronounKey": "tu",
+              "pronoun": "tu",
+              "form": "prenais",
+              "displayForm": "tu prenais"
+            },
+            {
+              "pronounKey": "ilElle",
+              "pronoun": "il / elle",
+              "form": "prenait",
+              "displayForm": "il / elle prenait"
+            },
+            {
+              "pronounKey": "nous",
+              "pronoun": "nous",
+              "form": "prenions",
+              "displayForm": "nous prenions"
+            },
+            {
+              "pronounKey": "vous",
+              "pronoun": "vous",
+              "form": "preniez",
+              "displayForm": "vous preniez"
+            },
+            {
+              "pronounKey": "ilsElles",
+              "pronoun": "ils / elles",
+              "form": "prenaient",
+              "displayForm": "ils / elles prenaient"
+            }
+          ]
+        },
+        {
+          "mood": "subjonctif",
+          "tense": "present",
+          "forms": [
+            {
+              "pronounKey": "je",
+              "pronoun": "je",
+              "form": "prenne",
+              "displayForm": "que je prenne"
+            },
+            {
+              "pronounKey": "tu",
+              "pronoun": "tu",
+              "form": "prennes",
+              "displayForm": "que tu prennes"
+            },
+            {
+              "pronounKey": "ilElle",
+              "pronoun": "il / elle",
+              "form": "prenne",
+              "displayForm": "qu'il prenne",
+              "acceptedDisplayForms": [
+                "qu'elle prenne"
+              ]
+            },
+            {
+              "pronounKey": "nous",
+              "pronoun": "nous",
+              "form": "prenions",
+              "displayForm": "que nous prenions"
+            },
+            {
+              "pronounKey": "vous",
+              "pronoun": "vous",
+              "form": "preniez",
+              "displayForm": "que vous preniez"
+            },
+            {
+              "pronounKey": "ilsElles",
+              "pronoun": "ils / elles",
+              "form": "prennent",
+              "displayForm": "qu'ils prennent",
+              "acceptedDisplayForms": [
+                "qu'elles prennent"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pouvoir",
+      "infinitive": "pouvoir",
+      "translation": "to be able to / can",
+      "group": "3rd",
+      "conjugationType": "irregular",
+      "auxiliary": "avoir",
+      "conjugations": [
+        {
+          "mood": "indicatif",
+          "tense": "present",
+          "forms": [
+            {
+              "pronounKey": "je",
+              "pronoun": "je",
+              "form": "peux",
+              "displayForm": "je peux"
+            },
+            {
+              "pronounKey": "tu",
+              "pronoun": "tu",
+              "form": "peux",
+              "displayForm": "tu peux"
+            },
+            {
+              "pronounKey": "ilElle",
+              "pronoun": "il / elle",
+              "form": "peut",
+              "displayForm": "il / elle peut"
+            },
+            {
+              "pronounKey": "nous",
+              "pronoun": "nous",
+              "form": "pouvons",
+              "displayForm": "nous pouvons"
+            },
+            {
+              "pronounKey": "vous",
+              "pronoun": "vous",
+              "form": "pouvez",
+              "displayForm": "vous pouvez"
+            },
+            {
+              "pronounKey": "ilsElles",
+              "pronoun": "ils / elles",
+              "form": "peuvent",
+              "displayForm": "ils / elles peuvent"
+            }
+          ]
+        },
+        {
+          "mood": "indicatif",
+          "tense": "passeCompose",
+          "forms": [
+            {
+              "pronounKey": "je",
+              "pronoun": "je",
+              "form": "ai pu",
+              "displayForm": "j'ai pu"
+            },
+            {
+              "pronounKey": "tu",
+              "pronoun": "tu",
+              "form": "as pu",
+              "displayForm": "tu as pu"
+            },
+            {
+              "pronounKey": "ilElle",
+              "pronoun": "il / elle",
+              "form": "a pu",
+              "displayForm": "il a pu"
+            },
+            {
+              "pronounKey": "nous",
+              "pronoun": "nous",
+              "form": "avons pu",
+              "displayForm": "nous avons pu"
+            },
+            {
+              "pronounKey": "vous",
+              "pronoun": "vous",
+              "form": "avez pu",
+              "displayForm": "vous avez pu"
+            },
+            {
+              "pronounKey": "ilsElles",
+              "pronoun": "ils / elles",
+              "form": "ont pu",
+              "displayForm": "ils ont pu"
+            }
+          ],
+          "auxiliary": "avoir"
+        },
+        {
+          "mood": "indicatif",
+          "tense": "imparfait",
+          "forms": [
+            {
+              "pronounKey": "je",
+              "pronoun": "je",
+              "form": "pouvais",
+              "displayForm": "je pouvais"
+            },
+            {
+              "pronounKey": "tu",
+              "pronoun": "tu",
+              "form": "pouvais",
+              "displayForm": "tu pouvais"
+            },
+            {
+              "pronounKey": "ilElle",
+              "pronoun": "il / elle",
+              "form": "pouvait",
+              "displayForm": "il / elle pouvait"
+            },
+            {
+              "pronounKey": "nous",
+              "pronoun": "nous",
+              "form": "pouvions",
+              "displayForm": "nous pouvions"
+            },
+            {
+              "pronounKey": "vous",
+              "pronoun": "vous",
+              "form": "pouviez",
+              "displayForm": "vous pouviez"
+            },
+            {
+              "pronounKey": "ilsElles",
+              "pronoun": "ils / elles",
+              "form": "pouvaient",
+              "displayForm": "ils / elles pouvaient"
+            }
+          ]
+        },
+        {
+          "mood": "subjonctif",
+          "tense": "present",
+          "forms": [
+            {
+              "pronounKey": "je",
+              "pronoun": "je",
+              "form": "puisse",
+              "displayForm": "que je puisse"
+            },
+            {
+              "pronounKey": "tu",
+              "pronoun": "tu",
+              "form": "puisses",
+              "displayForm": "que tu puisses"
+            },
+            {
+              "pronounKey": "ilElle",
+              "pronoun": "il / elle",
+              "form": "puisse",
+              "displayForm": "qu'il puisse",
+              "acceptedDisplayForms": [
+                "qu'elle puisse"
+              ]
+            },
+            {
+              "pronounKey": "nous",
+              "pronoun": "nous",
+              "form": "puissions",
+              "displayForm": "que nous puissions"
+            },
+            {
+              "pronounKey": "vous",
+              "pronoun": "vous",
+              "form": "puissiez",
+              "displayForm": "que vous puissiez"
+            },
+            {
+              "pronounKey": "ilsElles",
+              "pronoun": "ils / elles",
+              "form": "puissent",
+              "displayForm": "qu'ils puissent",
+              "acceptedDisplayForms": [
+                "qu'elles puissent"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vouloir",
+      "infinitive": "vouloir",
+      "translation": "to want",
+      "group": "3rd",
+      "conjugationType": "irregular",
+      "auxiliary": "avoir",
+      "conjugations": [
+        {
+          "mood": "indicatif",
+          "tense": "present",
+          "forms": [
+            {
+              "pronounKey": "je",
+              "pronoun": "je",
+              "form": "veux",
+              "displayForm": "je veux"
+            },
+            {
+              "pronounKey": "tu",
+              "pronoun": "tu",
+              "form": "veux",
+              "displayForm": "tu veux"
+            },
+            {
+              "pronounKey": "ilElle",
+              "pronoun": "il / elle",
+              "form": "veut",
+              "displayForm": "il / elle veut"
+            },
+            {
+              "pronounKey": "nous",
+              "pronoun": "nous",
+              "form": "voulons",
+              "displayForm": "nous voulons"
+            },
+            {
+              "pronounKey": "vous",
+              "pronoun": "vous",
+              "form": "voulez",
+              "displayForm": "vous voulez"
+            },
+            {
+              "pronounKey": "ilsElles",
+              "pronoun": "ils / elles",
+              "form": "veulent",
+              "displayForm": "ils / elles veulent"
+            }
+          ]
+        },
+        {
+          "mood": "indicatif",
+          "tense": "passeCompose",
+          "forms": [
+            {
+              "pronounKey": "je",
+              "pronoun": "je",
+              "form": "ai voulu",
+              "displayForm": "j'ai voulu"
+            },
+            {
+              "pronounKey": "tu",
+              "pronoun": "tu",
+              "form": "as voulu",
+              "displayForm": "tu as voulu"
+            },
+            {
+              "pronounKey": "ilElle",
+              "pronoun": "il / elle",
+              "form": "a voulu",
+              "displayForm": "il a voulu"
+            },
+            {
+              "pronounKey": "nous",
+              "pronoun": "nous",
+              "form": "avons voulu",
+              "displayForm": "nous avons voulu"
+            },
+            {
+              "pronounKey": "vous",
+              "pronoun": "vous",
+              "form": "avez voulu",
+              "displayForm": "vous avez voulu"
+            },
+            {
+              "pronounKey": "ilsElles",
+              "pronoun": "ils / elles",
+              "form": "ont voulu",
+              "displayForm": "ils ont voulu"
+            }
+          ],
+          "auxiliary": "avoir"
+        },
+        {
+          "mood": "indicatif",
+          "tense": "imparfait",
+          "forms": [
+            {
+              "pronounKey": "je",
+              "pronoun": "je",
+              "form": "voulais",
+              "displayForm": "je voulais"
+            },
+            {
+              "pronounKey": "tu",
+              "pronoun": "tu",
+              "form": "voulais",
+              "displayForm": "tu voulais"
+            },
+            {
+              "pronounKey": "ilElle",
+              "pronoun": "il / elle",
+              "form": "voulait",
+              "displayForm": "il / elle voulait"
+            },
+            {
+              "pronounKey": "nous",
+              "pronoun": "nous",
+              "form": "voulions",
+              "displayForm": "nous voulions"
+            },
+            {
+              "pronounKey": "vous",
+              "pronoun": "vous",
+              "form": "vouliez",
+              "displayForm": "vous vouliez"
+            },
+            {
+              "pronounKey": "ilsElles",
+              "pronoun": "ils / elles",
+              "form": "voulaient",
+              "displayForm": "ils / elles voulaient"
+            }
+          ]
+        },
+        {
+          "mood": "subjonctif",
+          "tense": "present",
+          "forms": [
+            {
+              "pronounKey": "je",
+              "pronoun": "je",
+              "form": "veuille",
+              "displayForm": "que je veuille"
+            },
+            {
+              "pronounKey": "tu",
+              "pronoun": "tu",
+              "form": "veuilles",
+              "displayForm": "que tu veuilles"
+            },
+            {
+              "pronounKey": "ilElle",
+              "pronoun": "il / elle",
+              "form": "veuille",
+              "displayForm": "qu'il veuille",
+              "acceptedDisplayForms": [
+                "qu'elle veuille"
+              ]
+            },
+            {
+              "pronounKey": "nous",
+              "pronoun": "nous",
+              "form": "voulions",
+              "displayForm": "que nous voulions"
+            },
+            {
+              "pronounKey": "vous",
+              "pronoun": "vous",
+              "form": "vouliez",
+              "displayForm": "que vous vouliez"
+            },
+            {
+              "pronounKey": "ilsElles",
+              "pronoun": "ils / elles",
+              "form": "veuillent",
+              "displayForm": "qu'ils veuillent",
+              "acceptedDisplayForms": [
+                "qu'elles veuillent"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
