@@ -7,7 +7,7 @@
 
 import Foundation
 
-struct Conjugation: Codable {
+struct Conjugation: Codable, Hashable {
     let mood: String
     let tense: String
     let forms: [ConjugationForm]

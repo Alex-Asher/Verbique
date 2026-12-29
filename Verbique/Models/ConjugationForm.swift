@@ -7,7 +7,7 @@
 
 import Foundation
 
-struct ConjugationForm: Codable {
+struct ConjugationForm: Codable, Hashable {
     let pronounKey: String
     let pronoun: String
     let form: String

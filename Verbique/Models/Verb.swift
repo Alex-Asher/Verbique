@@ -7,7 +7,7 @@
 
 import Foundation
 
-struct Verb: Codable, Identifiable {
+struct Verb: Codable, Identifiable, Hashable {
     let id: String
     let infinitive: String
     let translation: String

@@ -11,10 +11,34 @@ struct ContentView: View {
     let data: JSONVerbData = Bundle.main.decode("verbs.json")
     
     var body: some View {
-        List(data.verbs) { verb in
-            VStack(alignment: .leading) {
-                Text(verb.infinitive)
-                Text(verb.translation)
+        NavigationStack {
+            ZStack {
+                Color.appBackground
+                    .ignoresSafeArea()
+                
+                VStack {
+                    TopBar(verbs: data.verbs)
+                    
+                    ScrollView {
+                        LazyVStack {
+                            ForEach(data.verbs) { verb in
+                                NavigationLink(value: verb) {
+                                    VerbRow(verb: verb)
+                                }
+                            }
+                        }
+                        .padding(.horizontal, 20)
+                    }
+                    
+                    Spacer()
+                }
+            }
+            .navigationTitle("Verbique")
+            .navigationBarTitleDisplayMode(.inline)
+            .toolbarColorScheme(.dark, for: .navigationBar)
+            
+            .navigationDestination(for: Verb.self) { verb in
+                VerbDetailView(verb: verb)
             }
         }
     }

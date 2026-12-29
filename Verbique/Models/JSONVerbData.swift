@@ -7,7 +7,7 @@
 
 import Foundation
 
-struct JSONVerbData: Codable {
+struct JSONVerbData: Codable, Hashable {
     let schemaVersion: Int
     let language: String
     let verbs: [Verb]
